@@ -1,0 +1,18 @@
+{
+  "$schema": "https://www.schemastore.org/claude-code-marketplace.json",
+  "name": "zodiacos",
+  "owner": {
+    "name": "zodiacOS",
+    "url": "https://zodiacos.app"
+  },
+  "metadata": {
+    "description": "The zodiacOS plugin for Claude: your day, your pillars and your own records, run from Claude."
+  },
+  "plugins": [
+    {
+      "name": "zodiacos",
+      "source": "./plugins/zodiacos",
+      "description": "Plan and run your day in zodiacOS from Claude: tasks, calendar, pillars, habits, notes and your own money records."
+    }
+  ]
+}
