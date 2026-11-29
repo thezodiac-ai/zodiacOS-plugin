@@ -1,0 +1,24 @@
+name: Bug
+description: The plugin did something wrong or unexpected.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what you expected
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: What you asked Claude, in order. Leave out anything personal from your workspace.
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where you used it
+      description: claude.ai, desktop, Claude Code (with version), or a phone
+    validations:
+      required: true

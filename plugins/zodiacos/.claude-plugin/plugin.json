@@ -1,0 +1,14 @@
+{
+  "name": "zodiacos",
+  "displayName": "zodiacOS",
+  "version": "0.0.0",
+  "description": "Plan and run your day in zodiacOS from Claude: tasks, calendar, pillars, habits, notes and your own money records.",
+  "author": {
+    "name": "zodiacOS",
+    "url": "https://zodiacos.app"
+  },
+  "homepage": "https://zodiacos.app",
+  "repository": "https://github.com/zeatef/zodiacOS-plugin",
+  "license": "MIT",
+  "keywords": ["planner", "productivity", "personal-assistant", "calendar", "habits"]
+}
