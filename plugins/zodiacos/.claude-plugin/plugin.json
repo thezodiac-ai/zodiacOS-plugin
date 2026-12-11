@@ -8,7 +8,7 @@
     "url": "https://zodiacos.app"
   },
   "homepage": "https://zodiacos.app",
-  "repository": "https://github.com/zeatef/zodiacOS-plugin",
+  "repository": "https://github.com/thezodiac-ai/zodiacOS-plugin",
   "license": "MIT",
   "keywords": ["planner", "productivity", "personal-assistant", "calendar", "habits"]
 }

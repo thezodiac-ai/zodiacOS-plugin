@@ -22,7 +22,7 @@ nothing changes until you do.
 In Claude Code:
 
 ```text
-/plugin marketplace add zeatef/zodiacOS-plugin
+/plugin marketplace add thezodiac-ai/zodiacOS-plugin
 /plugin install zodiacos@zodiacos
 ```
 
