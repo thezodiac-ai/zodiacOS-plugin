@@ -3,7 +3,7 @@
 ## Reporting a vulnerability
 
 Please report it privately through GitHub:
-[Report a vulnerability](https://github.com/zeatef/zodiacOS-plugin/security/advisories/new).
+[Report a vulnerability](https://github.com/thezodiac-ai/zodiacOS-plugin/security/advisories/new).
 Don't open a public issue. Include what you found, how to reproduce it, and what it could expose.
 
 We reply within 3 business days, keep you updated until it is fixed, and credit you in the
