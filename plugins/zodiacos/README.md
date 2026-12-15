@@ -10,7 +10,8 @@ the account you approve when you sign in.
 In Claude Code:
 
 ```text
-/plugin install zodiacos --marketplace thezodiac-ai/zodiacOS-plugin
+/plugin marketplace add thezodiac-ai/zodiacOS-plugin
+/plugin install zodiacos@zodiacos
 ```
 
 On claude.ai and the desktop app, install it from the plugin directory once it is listed. After you install it, connect zodiacOS from the plugin's Connectors tab and sign in. Then ask Claude
