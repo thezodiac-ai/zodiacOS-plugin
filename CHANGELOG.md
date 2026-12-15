@@ -9,6 +9,12 @@ and versions follow [Semantic Versioning](https://semver.org/). The version in
 ### Added
 
 - The repository: marketplace manifest, plugin manifest, licence, community files and CI.
+- The plugin: the zodiacOS connector (`.mcp.json`), one short `zodiacos` skill, and the plugin's own
+  README and licence.
+- The fallback for Claude without the plugin: a skill file and a project block, built from the skill
+  and checked in CI.
+- PROMPTS.md: one-message prompts to start the day, close the day and plan the week, and the two
+  scheduled prompts for the morning brief and the close.
 
 ### Changed
 

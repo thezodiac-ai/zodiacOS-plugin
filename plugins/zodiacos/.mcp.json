@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "zodiacos": {
+      "type": "http",
+      "url": "https://my.zodiacos.app/api/mcp"
+    }
+  }
+}
