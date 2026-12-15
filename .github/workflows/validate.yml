@@ -24,6 +24,8 @@ jobs:
         run: claude plugin validate . --strict
       - name: Plugin manifest
         run: claude plugin validate ./plugins/zodiacos --strict
+      - name: The fallback matches the skill
+        run: scripts/fallback.sh check
       - name: Markdown structure
         run: npx -y markdownlint-cli2@0.18.1 "**/*.md"
       # The gitleaks GitHub Action needs a paid licence key on an organisation's repo,
