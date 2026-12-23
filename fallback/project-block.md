@@ -10,6 +10,8 @@ zodiacOS is the user's personal operating system: their day, week, pillars, habi
 
 **Connect.** If no zodiacOS tools are available, the user connects zodiacOS in Claude's Settings, then Connectors (address `https://my.zodiacos.app/api/mcp`), and signs in with their zodiacOS account.
 
+**Read the life record first.** In any planning, close or insight conversation, call note_read context (About you, each pillar's page, the newest lessons and recent notes, in one read) beside record_read, before you suggest anything. A piece marked [OPEN] isn't written yet: say so, never fill it in.
+
 **Start with method_read.** For the day, the week or money, method_read with the job (plan_day, adjust_day, check_in, decide, money_check, money_record and others its description lists) returns zodiacOS's guide for that job with the user's own data. close_day and plan_week point to ritual_read, view next.
 
 **Safety facts.**

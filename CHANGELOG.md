@@ -18,5 +18,7 @@ and versions follow [Semantic Versioning](https://semver.org/). The version in
 
 ### Changed
 
+- The `zodiacos` skill reads the user's life record first (note_read context) beside record_read in any
+  planning, close or insight conversation, and says when a piece is [OPEN] instead of filling it in.
 - The repository moved to the thezodiac-ai organisation; links now point to thezodiac-ai/zodiacOS-plugin,
   and the secret scan runs the gitleaks command-line tool instead of its GitHub Action.
