@@ -11,8 +11,8 @@ nothing changes until you do.
 
 - **The connector** (`.mcp.json`): one remote server, `https://my.zodiacos.app/api/mcp`. You sign in
   with your zodiacOS account the first time.
-- **One short skill**, `zodiacos`: what zodiacOS is, how to connect, that for the day, the week or
-  money Claude starts with the connector's `method_read`, and the safety facts. zodiacOS's own
+- **One short skill**, `zodiacos`: what zodiacOS is, how to connect, that for the day or the week
+  Claude starts with the connector's `method_read`, and the safety facts. zodiacOS's own
   guidance comes from the connector, with your data, never from this repository.
 
 ## What you can do with it
@@ -22,8 +22,6 @@ nothing changes until you do.
 - **Be your assistant:** start the day, say what's next, plan or lighten a day, one decision at a
   time, from what your workspace actually shows.
 - **Run the rituals:** the morning brief, the close of the day and the weekly plan.
-- **Keep your money records:** where you stand against the plan you declared, with every figure's
-  date. Records only: it never advises on investments and never moves money.
 
 ## Install (once released)
 
