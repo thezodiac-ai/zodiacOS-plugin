@@ -18,5 +18,8 @@ and versions follow [Semantic Versioning](https://semver.org/). The version in
 
 ### Changed
 
+- Money is out of the skill, the project block and the READMEs: zodiacOS holds Money until after its
+  launch, and a new account's Claude doesn't see it (the connector lists no money tool to an account
+  with Money off).
 - The repository moved to the thezodiac-ai organisation; links now point to thezodiac-ai/zodiacOS-plugin,
   and the secret scan runs the gitleaks command-line tool instead of its GitHub Action.
